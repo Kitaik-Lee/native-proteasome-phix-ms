@@ -43,7 +43,7 @@ These scripts expect the following input files in the working directory
   `HA-PSMD5ΔCT-OX` (used by `Figure5C.py`).
 
 The underlying mass spectrometry data are available at ProteomeXchange/PRIDE
-(accession[s]: **PXD0XXXXX**; see the manuscript's Data availability statement).
+(accession[s]: PXD066535 and PXD076795; see the manuscript's Data availability statement).
 
 ---
 
@@ -90,7 +90,7 @@ prints the computed values and *t*-test p-values to the terminal.
 ## Citation
 
 If you use this code, please cite the manuscript above and this archived
-repository (Zenodo DOI: **10.5281/zenodo.XXXXXXX**).
+repository (Zenodo DOI: 10.5281/zenodo.20707940).
 
 ## License
 
